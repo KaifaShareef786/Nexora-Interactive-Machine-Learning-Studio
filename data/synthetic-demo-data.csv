@@ -1,0 +1,19 @@
+sku_id,product_name,category,avg_daily_demand,demand_std,current_stock,in_transit_stock,lead_time_days,supplier_reliability,promotion_active,seasonal_index,recent_sales_trend,stockout_risk_label
+DEMO-SKU-001,UHT Milk Pack 1L (Carton),Dairy & Beverages,145,34,260,0,5,0.72,1,1.28,0.24,1
+DEMO-SKU-002,Black Tea Leaf 450g,Hot Beverages,112,18,980,200,4,0.94,0,1.05,0.04,0
+DEMO-SKU-003,Cooking Oil Pouch 1L,Edible Oils,168,42,390,100,6,0.68,1,1.32,0.29,1
+DEMO-SKU-004,Laundry Detergent 1kg,Home Care,94,19,510,0,5,0.85,0,1.08,0.09,0
+DEMO-SKU-005,Instant Noodles Family Pack,Packaged Foods,130,31,310,50,5,0.74,1,1.22,0.19,1
+DEMO-SKU-006,Mineral Water 1.5L (Case),Beverages,190,49,420,0,4,0.79,1,1.38,0.31,1
+DEMO-SKU-007,Biscuit Cream Twin Pack,Confectionery,88,14,860,150,4,0.95,0,0.96,-0.02,0
+DEMO-SKU-008,Bath Soap Herbal 115g,Personal Care,76,15,440,0,6,0.82,0,1.12,0.08,0
+DEMO-SKU-009,Dishwash Liquid Lemon 500ml,Home Care,64,12,590,100,5,0.91,0,0.98,0.01,0
+DEMO-SKU-010,Mango Nectar Juice 250ml,Beverages,154,44,310,80,5,0.71,1,1.35,0.27,1
+DEMO-SKU-011,Toothpaste Mint 140g,Personal Care,58,9,680,0,5,0.96,0,0.95,-0.03,0
+DEMO-SKU-012,Spices Mix Recipe Box 50g,Condiments,105,28,340,0,6,0.76,1,1.24,0.16,1
+DEMO-SKU-013,Infant Cereal 350g Tin,Nutrition,48,11,210,40,7,0.73,0,1.15,0.12,1
+DEMO-SKU-014,Shampoo Anti-Dandruff 180ml,Personal Care,72,16,520,120,5,0.89,0,1.02,0.03,0
+DEMO-SKU-015,Tomato Ketchup Pouch 800g,Condiments,82,21,380,0,5,0.81,1,1.14,0.11,1
+DEMO-SKU-016,Powdered Milk 400g Refill,Dairy & Beverages,98,27,245,60,6,0.69,1,1.26,0.21,1
+DEMO-SKU-017,Antiseptic Liquid 250ml,Health Care,42,8,490,0,4,0.93,0,0.94,-0.04,0
+DEMO-SKU-018,Salty Crisps Multipack,Snacks,122,33,460,90,4,0.84,0,1.16,0.10,0

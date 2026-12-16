@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nx-bg-base: #060b17;
+    --nx-bg-surface: #0b1326;
+    --nx-bg-elevated: #111c36;
+    --nx-border: rgba(148, 163, 184, 0.16);
+    --nx-border-strong: rgba(56, 189, 248, 0.34);
+    --nx-text-primary: #f1f5f9;
+    --nx-text-secondary: #cbd5e1;
+    --nx-text-muted: #94a3b8;
+    --nx-cyan: #22d3ee;
+    --nx-blue: #3b82f6;
+    --nx-violet: #8b5cf6;
+    --nx-emerald: #10b981;
+    --nx-amber: #f59e0b;
+    --nx-rose: #f43f5e;
+    --border-hairline: rgba(148, 163, 184, 0.16);
+  }
+
+  [data-theme="high-contrast"] {
+    --nx-bg-base: #000000;
+    --nx-bg-surface: #0a0a0a;
+    --nx-bg-elevated: #141414;
+    --nx-border: rgba(255, 255, 255, 0.35);
+    --nx-border-strong: #00e5ff;
+    --nx-text-primary: #ffffff;
+    --nx-text-secondary: #f1f5f9;
+    --nx-text-muted: #d4d4d8;
+    --border-hairline: rgba(255, 255, 255, 0.35);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--nx-bg-base);
+    color: var(--nx-text-primary);
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--nx-bg-base);
+    color: var(--nx-text-primary);
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, kbd, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Subtle futuristic AI laboratory blueprint grid backdrop */
+.nx-grid-backdrop {
+  background-image:
+    radial-gradient(circle at 14% 10%, rgba(34, 211, 238, 0.11), transparent 38%),
+    radial-gradient(circle at 86% 6%, rgba(139, 92, 246, 0.14), transparent 40%),
+    radial-gradient(circle at 52% 94%, rgba(59, 130, 246, 0.08), transparent 44%),
+    linear-gradient(rgba(148, 163, 184, 0.038) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.038) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Core glassmorphic laboratory surface utilities */
+.nx-panel {
+  background: linear-gradient(155deg, rgba(15, 25, 52, 0.92), rgba(9, 14, 31, 0.95) 60%, rgba(19, 14, 42, 0.9));
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px -18px rgba(2, 6, 23, 0.9), inset 0 1px 0 rgba(148, 163, 184, 0.08);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.nx-panel-hover:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  box-shadow: 0 16px 36px -14px rgba(34, 211, 238, 0.18), 0 0 0 1px rgba(139, 92, 246, 0.15);
+}
+
+.ml-surface {
+  background-color: var(--nx-bg-surface);
+  border: 1px solid var(--nx-border);
+}
+
+.ml-text-muted {
+  color: var(--nx-text-muted);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible range inputs */
+input[type="range"].nx-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #1e293b;
+  outline: none;
+}
+
+input[type="range"].nx-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #22d3ee;
+  border: 2px solid #060b17;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.25);
+}
+
+input[type="range"].nx-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #22d3ee;
+  border: 2px solid #060b17;
+  cursor: pointer;
+}
+
+input[type="range"].nx-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.45);
+}
+
+/* KaTeX readability on midnight-navy */
+.katex {
+  color: #e2e8f0;
+  font-size: 1.02em;
+}
+
+.katex-display {
+  margin: 0.45rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.2rem;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060b17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

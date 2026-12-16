@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA — Interactive Machine Learning Studio",
+  "description": "Advanced interactive academic Machine Learning studio for MATH 461 (BS Mathematics, 7th Semester, CASPAM, Bahauddin Zakariya University, Multan, Fall 2026) by Kaifa Shareef (BSM-23-26) under Prof. Dr. Imran Javaid, featuring 2D/3D mathematical laboratories, live algorithm engines, and PND FMCG Stockout Risk Prediction using Random Forest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
